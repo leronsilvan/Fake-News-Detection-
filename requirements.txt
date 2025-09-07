@@ -1,0 +1,5 @@
+numpy
+matplotlib
+scikit-learn
+tensorflow>=2.13
+bz2file
